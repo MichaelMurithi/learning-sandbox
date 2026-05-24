@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "@react-navigation/native": "^6.0.2",
+    "create-react-app": "^1.2.1",
+    "envinfo": "^7.5.1",
+    "react-native-safe-area-context": "^3.3.0",
+    "react-native-screens": "^3.5.0",
+    "react-scripts": "^1.1.5"
+  },
+  "name": "env",
+  "description": "A project meant to practice various concepts in react.\r #About\r Creating a pet adoption portal, where one can search for pets from a specified location, and of a particular breed and animal.",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mykemk/learn_React.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mykemk/learn_React/issues"
+  },
+  "homepage": "https://github.com/mykemk/learn_React#readme"
+}
